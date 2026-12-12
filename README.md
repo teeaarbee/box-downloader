@@ -58,7 +58,7 @@ A modern, cross-platform GUI application for downloading files and folders from 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/box-downloader.git
+   git clone https://github.com/teeaarbee/box-downloader.git
    cd box-downloader
    ```
 
@@ -80,7 +80,7 @@ A modern, cross-platform GUI application for downloading files and folders from 
 
 ### macOS Quick Launch
 
-Double-click `launch.command` to start the application.
+Double-click `box downloader launch.command` to start the application. It runs `./venv/bin/python box_downloader.py`, so create the `venv` virtual environment in the repo folder first (step 2 above).
 
 ## Usage
 
@@ -205,17 +205,17 @@ The default download location is your system's Downloads folder. Click **Browse.
 
 ### App crashes on macOS
 - Make sure you're using the Homebrew Python (Python 3.9+) instead of the system Python
-- Use the provided `launch.command` which uses the virtual environment
+- Use the provided `box downloader launch.command`, which uses the virtual environment
 
 ## Project Structure
 
 ```
-box_downloader/
+box-downloader/
 ├── box_downloader.py    # Main application
 ├── requirements.txt     # Python dependencies
-├── launch.command       # macOS launcher script
-├── venv/               # Virtual environment
-└── README.md           # This file
+├── box downloader launch.command   # macOS launcher (expects ./venv)
+├── LICENSE              # MIT
+└── README.md            # This file
 ```
 
 ## Dependencies
@@ -246,6 +246,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 This tool is not affiliated with, endorsed by, or sponsored by Box, Inc. Use it responsibly and in accordance with Box's Terms of Service.
 
----
-
-**Made with ❤️ for the open-source community**
+Status: works, last changed January 2026.
